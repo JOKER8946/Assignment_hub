@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Assignment Hub</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="container">
+        <header>
+            <h1>Assignment Hub</h1>
+            <p>Your one-stop solution for academic success.</p>
+            <div class="how-it-works">
+                <div class="step">
+                    <h3>Step 1</h3>
+                    <p>Fill the form below</p>
+                </div>
+                <div class="step">
+                    <h3>Step 2</h3>
+                    <p>Submit your details</p>
+                </div>
+                <div class="step">
+                    <h3>Step 3</h3>
+                    <p>Finalize on WhatsApp</p>
+                </div>
+            </div>
+        </header>
+
+        <main>
+            <section id="form-section">
+                <h2>Get a Quote</h2>
+                <form id="contact-form">
+                    <input type="hidden" name="access_key" value="2aaee5c0-383b-4a21-9c94-bd981272dec6">
+                    <div class="form-group">
+                        <label for="name">Name</label>
+                        <input type="text" id="name" name="name" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="usn">USN / Registration Number</label>
+                        <input type="text" id="usn" name="usn" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="semester">Semester</label>
+                        <select id="semester" name="semester" required>
+                            <option value="1st">1st Semester</option>
+                            <option value="2nd">2nd Semester</option>
+                            <option value="3rd">3rd Semester</option>
+                            <option value="4th">4th Semester</option>
+                            <option value="5th">5th Semester</option>
+                            <option value="6th">6th Semester</option>
+                            <option value="7th">7th Semester</option>
+                            <option value="8th">8th Semester</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="assignment_type">Assignment Type</label>
+                        <select id="assignment_type" name="assignment_type" required>
+                            <option value="Record">Record</option>
+                            <option value="Assignment">Assignment</option>
+                            <option value="PPT">PPT</option>
+                            <option value="Project Report">Project Report</option>
+                            <option value="Other">Other</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="deadline">Deadline</label>
+                        <input type="date" id="deadline" name="deadline" required>
+                    </div>
+                    <div class="form-group">
+                        <label for="notes">Additional Notes</label>
+                        <textarea id="notes" name="notes" rows="4"></textarea>
+                    </div>
+                    <button type="submit" id="submit-btn">Submit Request</button>
+                    <p id="loading-indicator" style="display: none; text-align: center; margin-top: 1rem;">Submitting...</p>
+                </form>
+            </section>
+
+            <section id="success-section">
+                <div class="checkmark">✓</div>
+                <h2>Submission Successful!</h2>
+                <p>One final step. Click the button below to confirm your order details on WhatsApp.</p>
+                <br>
+                <a href="#" id="whatsapp-link" class="whatsapp-btn" target="_blank">Finalize on WhatsApp</a>
+            </section>
+        </main>
+
+        <footer>
+            <p>&copy; 2025 Assignment Hub. All rights reserved.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
